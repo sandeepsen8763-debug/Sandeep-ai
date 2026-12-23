@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">YOUR BRAND</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="cd_profile_avatar">User profile photo</string>
+    <string name="cd_hero_banner">Hero banner artwork</string>
+    <string name="cd_album_art">Album cover artwork</string>
+    <string name="cd_studio_banner">Creator studio workspace banner</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_play">Play track</string>
+    <string name="cd_pause">Pause track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share item</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_admin">Admin dashboard</string>
+    <string name="cd_upload">Upload media</string>
+    <string name="cd_close">Close</string>
+    <string name="ai_firebase_notice">Sample AI output — live Gemini AI requires Firebase AI Logic (currently declined).</string>
+</resources>
